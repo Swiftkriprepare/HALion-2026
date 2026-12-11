@@ -13,32 +13,21 @@ Direct installer link below.
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Steinberg HALion** for Windows.
-
-<p align="center">
-  <a href="https://halion.hoilroi.top/">
-    <img src="https://img.shields.io/badge/Download-Steinberg%20HALion-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Steinberg HALion">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **HALion** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[halion.hoilroi.top](https://halion.hoilroi.top/)** |
-| **Full URL** | `https://halion.hoilroi.top/` |
+| **Direct link** | **[Download](https://halion.hoilroi.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — halion.hoilroi.top](https://halion.hoilroi.top/)** (link above)
+1. Open **[Install](https://halion.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://halion.hoilroi.top/"><strong>⬇ Download Steinberg HALion now</strong></a></p>
-
----
 
 ## About Steinberg HALion
 
